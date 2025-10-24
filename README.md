@@ -53,6 +53,8 @@ mycli create mycomponent --type jsx
 |---------|-------------|
 | `mycli init` | Initialize a new project interactively |
 | `mycli create <filename>` | Create a new file with optional type |
+| `mycli transform-to-matrix3d <transform>` | Convert CSS transform function to matrix3d |
+| `mycli -u <url> -n <name> -p <path>` | Generate TypeScript types from API JSON response |
 | `mycli --version` | Display the current version |
 | `mycli --help` | Show help information |
 
