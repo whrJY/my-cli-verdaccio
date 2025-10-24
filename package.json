@@ -1,0 +1,33 @@
+{
+  "name": "@yiding/my-cli-tool",
+  "version": "1.0.2",
+  "description": "A CLI tool",
+  "main": "bin/cli.js",
+  "bin": {
+    "mycli": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "cli",
+    "tool",
+    "scaffold"
+  ],
+  "author": "whr666",
+  "license": "MIT",
+  "dependencies": {
+    "@darkobits/lolcatjs": "^4.0.1",
+    "chalk": "4",
+    "commander": "^11.0.0",
+    "figlet": "^1.9.3",
+    "inquirer": "^8.2.5",
+    "ora": "^9.0.0",
+    "quicktype-core": "^23.2.6",
+    "shelljs": "^0.10.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e"
+}
